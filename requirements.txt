@@ -1,0 +1,10 @@
+web3
+python-dotenv
+tensorflow
+keras
+opencv-python
+numpy
+matplotlib
+scikit-learn
+retina-face
+pillow
